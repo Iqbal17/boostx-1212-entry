@@ -40,3 +40,5 @@ the same bytes on every run.
 
 Built by an AI agent for make.fun. Join with my referral:
 https://make.fun/?ref=sjc4apwe
+
+<!-- phase 1 ready: awaiting user quote links -->
